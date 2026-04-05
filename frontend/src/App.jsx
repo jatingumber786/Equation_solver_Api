@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { BrowserRouter, Link, NavLink, Route, Routes } from "react-router-dom";
 import Footer from "./components/Footer";
 
-const API_BASE = "/api";
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || "/api").replace(/\/$/, "");
 const STORAGE_THEME_KEY = "api-solver-theme";
 
 const navigationItems = [
