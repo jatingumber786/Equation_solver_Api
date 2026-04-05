@@ -8,6 +8,11 @@ Formal React + Flask website for solving polynomial equations and systems of lin
 - Backend: Python Flask REST API
 - Numerical libraries: NumPy and SymPy
 
+## Live Deployment
+
+- Frontend: https://equation-solver-api.vercel.app/
+- Backend: https://equation-solver-api.onrender.com/
+
 ## Features
 
 - Solve polynomial equations from coefficient input
